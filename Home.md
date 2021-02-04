@@ -1,1 +1,1 @@
-Welcome to the auditlog wiki!
+## Installation
